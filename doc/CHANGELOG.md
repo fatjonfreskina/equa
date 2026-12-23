@@ -7,7 +7,7 @@ Il versionamento segue [Semantic Versioning](https://semver.org/lang/it/).
 
 ---
 
-## [2.0] Frontend; Backend - 2026-12-23
+## [2.0.0] Frontend; Backend - 2026-12-23
 
 ### Aggiunto
 
